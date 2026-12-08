@@ -1,0 +1,6 @@
+# Tiền xử lý (Pre-processing)
+number = int(input("Nhập một số nguyên: "))
+# xử lý (Processing)
+check = (int(number)) and (number > 0) and (number % 3 == 0)
+# xuất kết quả (Output)
+print(f"Số {number} là {check}")
